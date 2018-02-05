@@ -21,7 +21,7 @@ You can find info how to secure your VPS with Bitvise here https://www.bitvise.c
 The Local wallet Setup:
 -----------------------
 
-First Download the DeviantCoin from the official website: https://www.DeviantCoin.io/
+First Download the DeviantCoin from the official website: http://www.DeviantCoin.io/
 Go to wallet, windows.
 
 Once installed you should Encrypt the wallet, and keep your password safe.
