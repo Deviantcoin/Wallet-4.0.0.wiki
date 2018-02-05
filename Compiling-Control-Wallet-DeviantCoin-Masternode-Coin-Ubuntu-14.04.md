@@ -70,7 +70,7 @@ sudo nano /etc/fstab
 ##(Save and exit)
 
 cd ~
-git clone https://github.com/DeviantMasternodecoin/Deviantcoin.git
+git clone https://github.com/Deviantcoin/Source.git
 cd ~/Deviantcoin/src
 make -f makefile.unix # Headless
 
