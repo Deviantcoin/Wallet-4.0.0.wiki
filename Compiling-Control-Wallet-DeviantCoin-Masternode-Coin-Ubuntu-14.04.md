@@ -1,7 +1,12 @@
-Compiling Control Wallet DeviantCoin Masternode Coin -- Ubuntu 14.04 Required For linux. **Not compatible with Ubuntu 16.04 **
+
+Compiling Control Wallet Deviant Masternode Coin -- Ubuntu 14.04 Required For linux.
+Not compatible with Ubuntu 16.04
+---------------------------------------------
+
 Once you purchased a fresh VPS Ubuntu 14.04 Server,
 
-Start by copy-pasting the following commands one by one: (in the console you paste using right click-enter).
+Start by copy-pasting the following commands one by one:
+(in the console you paste using right click-enter).
 
 Do these steps as a root
 
@@ -9,63 +14,106 @@ sudo apt-get update
 
 apt-get upgrade
 
+
 Install Essentials:
+------------------
 sudo apt-get install build-essential libtool autotools-dev pkg-config libssl-dev libboost-all-dev autoconf automake libdb4.8 libdb4.8-dev libdb4.8++-dev
 
+
 Install libsecp256k1 as a root:
-sudo apt-get install git git clone https://github.com/bitcoin-core/secp256k1 cd ~/secp256k1 ./autogen.sh ./configure make ./tests sudo make install # optional
+--------------------
+sudo apt-get install git
+git clone https://github.com/bitcoin-core/secp256k1
+cd ~/secp256k1
+./autogen.sh
+./configure
+make
+./tests
+sudo make install  # optional
 
 Install libgmp:
-sudo apt-get install libgmp-dev
+---------------
+sudo apt-get install libgmp-dev 
 
 Install Openssl:
+---------------
 sudo apt-get install openssl
 
 Berkeley:
+---------------------
 sudo apt-get install software-properties-common
 
+
+
+
 sudo add-apt-repository ppa:bitcoin/bitcoin
+
 
 sudo apt-get install libdb4.8-dev libdb4.8++-dev
 
 new messages
 
-Swap Memory For Memory Allocation:
-sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000 sudo mkswap /var/swap.img sudo swapon /var/swap.img sudo chmod 0600 /var/swap.img sudo chown root:root /var/swap.img sudo nano /etc/fstab
 
-----Note Edit as Nano----- /var/swap.img none swap sw 0 0
+
+Swap Memory For Memory Allocation:
+----------
+sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
+sudo mkswap /var/swap.img
+sudo swapon /var/swap.img
+sudo chmod 0600 /var/swap.img
+sudo chown root:root /var/swap.img
+sudo nano /etc/fstab 
+ 
+----Note Edit as Nano-----
+/var/swap.img none swap sw 0 0
 
 ##(Save and exit)
 
-cd ~ git clone https://github.com/Deviantcoin/Source.git cd ~/Deviantcoin/src make -f makefile.unix # Headless
+cd ~
+git clone https://github.com/DeviantMasternodecoin/Deviantcoin.git
+cd ~/Deviantcoin/src
+make -f makefile.unix # Headless
 
 ---Note edit as nano------
 
 nano ~/.Deviant/Deviant.conf
 
-##navigate and edit the file to make it look like this: ##(Change username and password)
+##navigate and edit the file to make it look like this:
+##(Change username and password)
 
 rpcuser=yourusername
 
 rpcpassword=yourpassword
 
+
+
+
 rpcallowip=127.0.0.1
 
-daemon=1 server=1
+
+
+
+daemon=1
+server=1
+
 
 listen=1
 
+
 ##(Save And Exit)
+
 
 cd ~/Deviantcoin/src
 
-To run Control Wallet do this ./Deviantd
+To run Control Wallet do this 
+./Deviantd
 
 You should see server starting
 
-To check the status of your masternode,
+To check the status of your masternode, 
 
-./Deviantd getinfo
+./Deviantd getinfo 
+
 
 Once the blocks number is the same that you can see in the help-debug window-information of your synced local wallet, or on the block explorer, it means your vps wallet is synced.
 
@@ -79,4 +127,5 @@ You can check status in the local console by typing masternode status
 
 If you get "status" : 1 it's all good!
 
-Enjoy !
+
+Enjoy !  
