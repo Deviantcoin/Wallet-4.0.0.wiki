@@ -7,4 +7,11 @@ Welcome to the Deviant Coin wiki!
 
 ## [Basic Masternode Setup Guide - Windows](https://github.com/Deviantcoin/Wallet/wiki/BASIC-MASTERNODE-GUIDE-FOR-WINDOWS) 
 
-## [Basic Masternode Setup Guide - Windows](https://github.com/Deviantcoin/Wallet/wiki/BASIC-MASTERNODE-GUIDE-FOR-WINDOWS) 
+## [Multiple Masternode Setup Guide - Windows](https://github.com/Deviantcoin/Wallet/wiki/MULTIPLE-MASTERNODES-SETUP-GUIDE---Windows) 
+
+## [Hot Cold wallet Masternode Guide - Windows](https://github.com/Deviantcoin/Wallet/wiki/DeviantCoin-Hot-Cold-VPS-Masternode-on-Windows) 
+
+## [Hot Cold wallet Masternode Guide - Linux](https://github.com/Deviantcoin/Wallet/wiki/DeviantCoin-Hot-Cold-VPS-Masternode-on-Linux) 
+
+## [Compiling Control Wallet - Windows ](https://github.com/Deviantcoin/Wallet/wiki/Compiling-Control-Wallet-DeviantCoin-Masternode-Coin-Ubuntu-14.04) 
+
