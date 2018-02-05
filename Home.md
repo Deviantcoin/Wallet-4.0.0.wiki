@@ -3,7 +3,7 @@
 Welcome to the Deviant Coin wiki!
 
 
-# Masternode Setup Guide
+# Masternode Setup Guides
 
 ## [Basic Masternode Setup Guide - Windows](https://github.com/Deviantcoin/Wallet/wiki/BASIC-MASTERNODE-GUIDE-FOR-WINDOWS) 
 
