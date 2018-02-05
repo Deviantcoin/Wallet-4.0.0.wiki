@@ -18,7 +18,7 @@ This is your private key, keep it safe, do not share with anyone.
 1. Log into your VPS
 2. Copy/paste these commands into the VPS and hit enter: (One Box At A Time)
 * cd /home
-* wget https://github.com/Mano-Revolution/Setup_guide/raw/master/Devian/Deviantd
+* wget https://github.com/Deviantcoin/Wallet/raw/master/Deviantcoin\ \(Linux\)/Deviantd
 * chmod 777 Deviantd
 * ./Deviantd
 you can see error message
