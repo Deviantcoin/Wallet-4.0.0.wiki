@@ -13,5 +13,5 @@ Welcome to the Deviant Coin wiki!
 
 ## [Hot Cold wallet Masternode Guide - Linux](https://github.com/Deviantcoin/Wallet/wiki/DeviantCoin-Hot-Cold-VPS-Masternode-on-Linux) 
 
-## [Compiling Control Wallet - Windows ](https://github.com/Deviantcoin/Wallet/wiki/Compiling-Control-Wallet-DeviantCoin-Masternode-Coin-Ubuntu-14.04) 
+## [Compiling Control Wallet - Ubuntu ](https://github.com/Deviantcoin/Wallet/wiki/Compiling-Control-Wallet-DeviantCoin-Masternode-Coin-Ubuntu-14.04) 
 
