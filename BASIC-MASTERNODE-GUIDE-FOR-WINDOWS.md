@@ -12,16 +12,31 @@ Pay 5000 DEV exactly into this address. No more, no less.
 
  Go to RUN -> %appdata% -> Common Files -> Deviant Folder -> Open Wallet Configuration File. Open the file in Note and paste the following two lines.Config file is located as Deviant.cnf
 
-masternode=1
+***
+
+masternode=1 
+
 masternodeprivkey=
+
 rpcuser=user
+
 rpcpassword=ytoi0s3xuTqrVrF
+
 rpcallowip=127.0.0.1
+
 daemon=1
+
 server=1
+
 listen=1
+
 port=7118
+
 rpcport=7117
+
+
+***
+
 
 In the Console Debug window enter "masternode genkey" and copy the result. This is your MASTERNODE PRIVKEY.
 This is your MASTERNODE PRIVKEY.
