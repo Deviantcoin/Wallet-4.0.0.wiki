@@ -1,6 +1,6 @@
 v2.0
 -------------------------------------------------------------------------------------------
-This is a step by step procedure to setup a HarvestCoin Hot-Cold VPS Masternode on Windows.
+This is a step by step procedure to setup a DeviantCoin Hot-Cold VPS Masternode on Windows.
 -------------------------------------------------------------------------------------------
 
 We will be setting up two masternode wallets:
@@ -21,7 +21,7 @@ You can find info how to secure your VPS with Bitvise here https://www.bitvise.c
 The Local wallet Setup:
 -----------------------
 
-First Download the HarvestCoin from the official website: https://www.harvestcoin.org/
+First Download the DeviantCoin from the official website: https://www.DeviantCoin.io/
 Go to wallet, windows.
 
 Once installed you should Encrypt the wallet, and keep your password safe.
@@ -36,16 +36,16 @@ What you are searching for is these informations:
 Masternode deposit address:
 Masternode private key:
 Remote IP address:
-Port:12116
-Valid 2500 HC Transaction Hash:
-Valid 2500 HC Transaction Index:
+Port:7118
+Valid 5000 DEV Transaction Hash:
+Valid 5000 DEV Transaction Index:
 
 To find those infos, 
 Go to Help -> Debug Window and Select The Console Tab
 
 In the Console window bottom field, type getaccountaddress 0 and copy the result to your notepad.
-This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode. Pay 2500 HARVEST exactly into this address. No more, no less.
-If you were sent more or less than 2500 HC, send exactly 2500 to yourself so you have a valid transaction.
+This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode. Pay 5000 Deviant exactly into this address. No more, no less.
+If you were sent more or less than 5000 DEV, send exactly 5000 to yourself so you have a valid transaction.
 You need 15 confirmations on your valid tx to start your masternode.
 
 In the Console Debug window enter “masternode genkey” and copy the result to your notepad.
@@ -55,9 +55,9 @@ Now we need to open the local wallet configuration file, it's in a hidden folder
 
 Press once on the windows key on the bottom left of the keyboard, the type directly %appdata% and press enter.
 
-It should open your roaming folder where you can find the Harvest folder
+It should open your roaming folder where you can find the Deviant folder
 
-Enter the Harvest Folder and double click on Harvest.conf
+Enter the Deviant Folder and double click on Deviant.conf
 
 It should open the file in Notepad. Then paste these lines:
 
@@ -69,14 +69,14 @@ masternodeaddr=		(IP:Port)
 
 
 Go back to your Notepad and copy-paste your private key after the equals sign of “masternodeprivkey=”.
-Paste the IP and PORT after masternodeaddr=   (example 23.34.32.220:12116)  
-IP is your remote VPS IP Address, Port for this coin is 12116  
-Now save and close the Harvest.conf file.
+Paste the IP and PORT after masternodeaddr=   (example 23.34.32.220:7118)  
+IP is your remote VPS IP Address, Port for this coin is 7118  
+Now save and close the Deviant.conf file.
 
 One thing done.
 
 Now we need to find the Valid transaction proof:  
-(You need to have already made your exact 2500 transaction, and have the wallet unlocked sync, and 15 confirmations for this).
+(You need to have already made your exact 5000 transaction, and have the wallet unlocked sync, and 15 confirmations for this).
 
 Go to the help, debug window, console.
 
@@ -102,18 +102,18 @@ Go to the local wallet, masternode tab, click create.
 Fill in the fields:
 
 Alias: 		(name of your masternode)
-Address:	(IP:Port  example 23.34.32.220:12116)  IP is your remote VPS IP Address, Port for this coin is 12116 
+Address:	(IP:Port  example 23.34.32.220:7118)  IP is your remote VPS IP Address, Port for this coin is 7118 
 PrivKey:	Your masternode private key
 TxHash:		Your valid Transaction hash, (the long string clean without the extra stuff)
 Output Index:	Your valid transaction index (0 or 1)
-Reward Address: Your HarvestCoin Address
+Reward Address: Your DeviantCoin Address
 Reward:		I put 100%
 
 click ok,
 
 Close the wallet by going to File -> Exit.
 
-It should have created a file in your %appdata% roaming folder-Harvest called masternode.conf
+It should have created a file in your %appdata% roaming folder-Deviant called masternode.conf
 
 You can open it to check (Optional)
 
@@ -123,13 +123,13 @@ In there you should have just one long string with all your infos one after the 
 
 Now you know where to find it.
 
-Open the HARVEST Wallet again by running Harvest-qt.exe.
+Open the Deviant Wallet again by running Deviant-qt.exe.
 
 The Local side is done, now we need to setup the VPS:
 
 
 ------------------------------------------------
-Setting up the remote HarvestCoin Wallet On VPS 
+Setting up the remote DeviantCoin Wallet On VPS 
 ------------------------------------------------
 
 * This is based on Crave's masternode setup by clif-on-crypto on steemit: 
@@ -192,13 +192,13 @@ sudo ufw enable
 Step 4 : Compiling the wallet
 
 sudo apt-get install git
-git clone https://github.com/HarvestMasternodecoin/Harvestcoin.git
+git clone https://github.com/Deviantcoin/Source.git
 
 Step 5: You need to install dependencies
 
 sudo apt-get -y update && sudo apt-get -y install build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool
 
-cd ~/Harvestcoin/src
+cd ~/DeviantCoin/src
 make -f makefile.unix
 
 (this step takes a while, make sure it does not give you an error message at the end)
@@ -214,7 +214,7 @@ make -f makefile.unix
 
 * If you want to see the different functions of your wallet you can type:
 
-* ./Harvestd help 
+* ./Deviantd help 
 
 * -This was optional, only to help in case of problems or if you are curious-
 
@@ -224,17 +224,17 @@ make -f makefile.unix
 Step 6: Now you can Start your VPS masternode:
 
 
-./Harvestd
+./Deviantd
 
 (It should say   - It is recommended you use the following random password:   etc...
 
-And exit normally, it wants you to set a user and password in the file ~/.Harvest/Harvest.conf
+And exit normally, it wants you to set a user and password in the file ~/.Deviant/Deviant.conf
 You can use the password it suggests, or use another one you choose.
 
 
-Step 7: Editing Harvest.conf to set user and password (Note edit as nano)
+Step 7: Editing Deviant.conf to set user and password (Note edit as nano)
 
-nano ~/.Harvest/Harvest.conf
+nano ~/.Deviant/Deviant.conf
 
 ##navigate and edit the file to make it look like this:
 ##(Change username and password)
@@ -255,7 +255,7 @@ listen=1
 Let's Start the server again:
 
 
-./Harvestd
+./Deviantd
 
 You should see server starting, and let it sync for a while.
 
@@ -263,7 +263,7 @@ To check the status of your masternode,
 
 
 Press enter to get command line active if it's not
-./Harvestd getinfo 
+./Deviantd getinfo 
 
 
 Once the blocks number is the same that you can see in the help-debug window-information of your synced local wallet, or on the block explorer, it means your vps wallet is synced.
@@ -278,6 +278,6 @@ You can check status in the local console by typing masternode status
 
 If you get "status" : 1 it's all good! You don't need to keep you local open now.
 
-If it's not working i suggest you go to the HarvestCoin slack to ask for help https://harvestmasternodecoin.slack.com
+If it's not working i suggest you go to the DeviantCoin Discord to ask for help https://discord.gg/ahRgB5U
 
 Enjoy your rewards !  
