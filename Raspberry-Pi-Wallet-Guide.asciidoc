@@ -1,4 +1,6 @@
-A guide can be found here for installing Ubuntu Mate on your Linux device. https://www.google.es/amp/s/fossbytes.com/install-ubuntu-mate-on-raspberry-pi-2-3/amp/
+A guide can be found here for installing Ubuntu Mate on your Linux device.
+
+https://www.google.es/amp/s/fossbytes.com/install-ubuntu-mate-on-raspberry-pi-2-3/amp/
 
 1.Start by downloading the DeviantCoin-QT wallet file that has been compiled for this application. You can either download this straight to your Pi desktop, or download it on another device and then transfer it to your Pi desktop VIA USB. Here is a link to the compiled wallet file: 
 
@@ -8,20 +10,30 @@ https://github.com/Deviantcoin/Wallet/raw/master/Deviant-qt-rasp/DeviantCoin-qt
 
 3.Within the terminal window, you are going to need to start typing some commands. The first sudo command will require you to enter your system password to execute. Any time you are prompted with a y/n scenario, type y then press enter.
 
-sudo add-apt-repository ppa:bitcoin/bitcoin 
+sudo add-apt-repository ppa:bitcoin/bitcoin
+
 sudo apt-get update
-sudo apt-get install libdb4.8-dev libdb4.8 
+
+sudo apt-get install libdb4.8-dev libdb4.8
+
 sudo apt-get install libdb++-dev
+
 sudo apt-get install libdb4.8-dev libdb4.8++-dev
+
 sudo apt-get install libssl-dev libdb-dev libdb++-dev libqrencode-dev
+
 sudo apt-get install libboost-all-dev
 
 4.After installing all dependencies, within terminal type the commands in the following order. Each new line is a seperate command. The third command line starts with a lowercase “L” not an “I”
 
-cd Desktop 
+cd Desktop
+
 pwd
+
 ls
+
 chmod 777 DeviantCoin-qt
+
 ./DeviantCoin-qt
 
 
