@@ -158,11 +158,11 @@ _Hit the plus top right to add new instances_
 
 * Download and execute script on VPS:
 
-> wget https://raw.githubusercontent.com/XeZZoR/scripts/master/Deviant/deviant_setup.sh
+       wget https://raw.githubusercontent.com/XeZZoR/scripts/master/Deviant/deviant_setup.sh
 
-> chmod 777 deviant_setup.sh
+       chmod 777 deviant_setup.sh
 
-> ./deviant_setup.sh
+       ./deviant_setup.sh
 
 
 ![](http://deviantcoin.io/gfx/g/12.png)
