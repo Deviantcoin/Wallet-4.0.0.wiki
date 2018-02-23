@@ -15,5 +15,7 @@ Welcome to the Deviant Coin wiki!
 
 ## [Wallet Syncronization Guide](https://github.com/Deviantcoin/Wallet/wiki/Wallet-Syncronization-Guide) 
 
+## [Raspberry Pi Wallet Guide](https://github.com/Deviantcoin/Wallet/wiki/Raspberry-Pi-Wallet-Guide) 
+
 ## [Compiling Control Wallet - Ubuntu ](https://github.com/Deviantcoin/Wallet/wiki/Compiling-Control-Wallet-DeviantCoin-Masternode-Coin-Ubuntu-14.04) 
 
