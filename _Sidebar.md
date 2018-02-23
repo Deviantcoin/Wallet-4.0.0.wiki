@@ -1,0 +1,1 @@
+![](http://explorer.deviantcoin.io/images/logo.png)
