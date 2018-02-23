@@ -9,6 +9,8 @@
 
 ## [Hot Cold Wallet Masternode VPS Guide - Windows/Linux](https://github.com/Deviantcoin/Wallet/wiki/DeviantCoin-Hot-Cold-VPS-Masternode-on-Windows) 
 
+## [Masternode Video Guide] (https://www.youtube.com/watch?v=77wc7yI1EL4)
+
 # Other Guides
 
 ## [Wallet Syncronization Guide](https://github.com/Deviantcoin/Wallet/wiki/Wallet-Syncronization-Guide) 
