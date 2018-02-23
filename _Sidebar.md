@@ -1,1 +1,1 @@
-![](http://explorer.deviantcoin.io/images/logo.png)
+![](http://deviantcoin.io/gfx/logo/Asset%202.png)
