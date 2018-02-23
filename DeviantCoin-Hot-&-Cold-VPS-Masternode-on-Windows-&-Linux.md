@@ -162,7 +162,7 @@ _Hit the plus top right to add new instances_
 
       chmod 777 setup.sh
 
-     ./setup.sh
+      ./setup.sh
 
 
 ![](http://deviantcoin.io/gfx/g/12.png)
