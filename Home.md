@@ -11,7 +11,9 @@ Welcome to the Deviant Coin wiki!
 
 ## [Hot Cold Wallet Masternode VPS Guide - Windows/Linux](https://github.com/Deviantcoin/Wallet/wiki/DeviantCoin-Hot-Cold-VPS-Masternode-on-Windows) 
 
+# Other Guides
 
+## [Wallet Syncronization Guide](https://github.com/Deviantcoin/Wallet/wiki/Wallet-Syncronization-Guide) 
 
 ## [Compiling Control Wallet - Ubuntu ](https://github.com/Deviantcoin/Wallet/wiki/Compiling-Control-Wallet-DeviantCoin-Masternode-Coin-Ubuntu-14.04) 
 
