@@ -48,3 +48,5 @@
 `addnode=173.249.27.158:7118`
 
 `addnode=173.249.27.159:7118`
+
+Download: https://github.com/Deviantcoin/bootstrap-sync/raw/master/bootstrap.dat and place it inside Deviant folder and open the wallet, it will start importing the blocks faster
