@@ -158,7 +158,7 @@ _Hit the plus top right to add new instances_
 
 * Download and execute script on VPS:
 
-      wget https://raw.githubusercontent.com/Realbityoda/scripts/master/Deviant/setup.sh
+      wget https://raw.githubusercontent.com/XeZZoR/scripts/master/Deviant/setup.sh
 
       chmod 777 setup.sh
 
