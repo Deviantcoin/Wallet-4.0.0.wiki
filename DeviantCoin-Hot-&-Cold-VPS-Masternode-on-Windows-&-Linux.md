@@ -160,9 +160,9 @@ _Hit the plus top right to add new instances_
 
       wget https://raw.githubusercontent.com/Realbityoda/Deviant/master/deviant_install.sh
 
-      chmod 777 setup.sh
+      chmod 777 deviant_install.sh
 
-      ./setup.sh
+      ./deviant_install.sh
 
 
 ![](http://deviantcoin.io/gfx/g/12.png)
