@@ -1,244 +1,202 @@
-## Part 1
-# **Controller-Cold-Setup**
+![Example-Logo](https://i.imgur.com/rEBnrS0.png)
+# Deviant Masternode Setup Guide (Ubuntu 16.04)
+This guide will assist you in setting up a Deviant Masternode on a Linux Server running Ubuntu 16.04. (Use at your own risk)
 
-This is the advised Method to setup your Masternodes. The wallet containing the coins does not have to be exposed and can run on your local computer. It does not have to run all the time and you are not vulnerable to someone hacking your VPS because all he can do when he hacked your VPS is stop your MNs but not steal your coins!
-Desktop Wallet Setup 
-In the first steps the desktop wallet will be setup. This is the wallet you can run on your local PC. When the masternodes are connected, this wallet can be closed and the PC does not have to run in order for the masternodes to generate rewards.
-
-We will create an address, private key and transaction for each masternode (MN in the following) and show the necessary steps for configuration.
-
+If you require further assistance contact the support team @ [Discord](https://discord.gg/ahRgB5U)
+***
+## Requirements
+1) **5,000 Deviant coins.**
+2) **A Vultr VPS running Linux Ubuntu 16.04.**
+3) **A Windows local wallet.**
+4) **An SSH client such as [Bitvise](https://dl.bitvise.com/BvSshClient-Inst.exe)**
+***
+## Contents
+* **Section A**: Creating the VPS within [Vultr](https://www.vultr.com/?ref=7296974).
+* **Section B**: Downloading and installing Bitvise.
+* **Section C**: Connecting to the VPS and installing the MN script via Bitvise.
+* **Section D**: Preparing the local wallet.
+* **Section E**: Connecting & Starting the masternode.
 ***
 
-* Open Console: Tools → Debug window
-
-![1st Step](http://deviantcoin.io/gfx/g/1.png)
-
+## Section A: Creating the VPS within [Vultr](https://www.vultr.com/?ref=7296974) 
+***Step 1***
+* Register at [Vultr](https://www.vultr.com/?ref=7296974)
 ***
 
-* Type “getaccountaddress MN1” and press Enter. This is the address your masternode will be affiliated to.
-
-![2nd ](http://deviantcoin.io/gfx/g/2.png)
-
-
-      You can view all created addresses under 'Receiving Addresses'
-![](http://deviantcoin.io/gfx/g/3.png)
-
-
+***Step 2***
+* After you have added funds to your account go [here](https://my.vultr.com/deploy/) to create your Server
 ***
 
-* Send exactly 5000 coins to the created MN address. 
-![](http://deviantcoin.io/gfx/g/4.png)
-_Click on “add recipient” to add lines so you can send to all nodes in one transaction._
-
-
+***Step 3*** 
+* Choose a server location (preferably somewhere close to you)
+![Example-Location](https://i.imgur.com/ozi7Bkr.png)
 ***
 
-* Now create (or open) the “masternode.conf” this file is located under %appdata%\Roaming\Deviant.
-
-  [Make sure you have the right extension!](https://www.techadvisor.co.uk/how-to/software/how-show-or-hide-file-extensions-3341794/)
-
-  We will now add a Line for each MN with the following Format:
- 
-    *Begin by entering and alias IP:port
-
-    *Alias: The name of the MN receiving address (we named them MN1, MN2, …)
-
-    *IP: The static IP of your server (If you don’t have one scroll down to find out where to get one!)
-
-    *Port: A port the MN will connect to. The port is fixed to 7118 and you need a separate IP (VPS) for each running node!
-
-![](http://deviantcoin.io/gfx/g/5.png)
-
-   _You cannot have more than one node per IP make sure the port is 7118. If you don’t have a linux VPS by now please scroll down to “Get a Linux VPS first”_
-
-
+***Step 4***
+* Choose a server type: Ubuntu 16.04
+![Example-OS](https://i.imgur.com/aSMqHUK.png)
 ***
 
-* Next we get the “masternodeprivkey“.
-
-   *Open debug console again, type “masternode genkey” and press enter.
-
-![](http://deviantcoin.io/gfx/g/6.png)
-
-    *Copy the output keys to the config.
-
-![](http://deviantcoin.io/gfx/g/7.png) 
-_The private keys are used for voting and identify you as the real owner so don’t share them_
-
+***Step 5***
+* Choose a server size: $5/mo will be fine 
+![Example-OS](https://i.imgur.com/UoGoHcM.png)
 ***
 
-* Next we will add txhash and outputindex. 
-Go to the debug console again, type “masternode outputs” and press enter.
- 
-![](http://deviantcoin.io/gfx/g/19.png)
-
-    *If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple 
-     will be added. So every masternode has a unique pair of txhash and outputindex
-
-    *Copy the information to the config file (Make sure you don’t forget the index!)
-
-![](http://deviantcoin.io/gfx/g/20.png)
-
-     _This is what your config should finally look like_
-
-
-
+***Step 6*** 
+* Set a Server Hostname & Label (name it whatever you want)
+![Example-hostname](https://i.imgur.com/uu0rvOr.png)
 ***
 
-* Save the file and restart the wallet.
+***Step 7***
+* Click "Deploy now"
 
-![](http://deviantcoin.io/gfx/g/8.png)
-
-_Verify now that your MN are shown in the Masternodes tab. If they don’t appear press the “update”-Button below. It will say “Not in Masternode list” for now._
-
-
-***
-
-***
-## Part 2
-
-# **Getting a VPS**
- 
-For the cold wallets you first need a linux VPS. You can get very cheap ones for 5$ here: https://www.vultr.com/. These can run around 3 different MNs so you can use them for other coins too!  The more isolation you have the less likely you are hit big by a server outage so don’t put to many eggs in one basket.
-After registration you get to the Dashboard. You have to do the first payment with something else then Bitcoin. After the first payment you can pay the servers in BTC.
-
-* Deploy the server
-
-![](http://deviantcoin.io/gfx/g/9.png)
-
-_Hit the plus top right to add new instances_
-
-
-
-***
-
-![](http://deviantcoin.io/gfx/g/10.png)
-
-
+![Example-Deploy](https://i.imgur.com/4qpYuH0.png)
 ***
 
 
+## Section B: Downloading and installing BitVise. 
 
-*  Choose a region near you. It does not really matter.
-
-    *As “Server Type” choose Ubuntu and klick 16.04 (Important don’t take 17.10!)
-
-    *As Server Size choose the 5$ instance with 1GB Ram. If available you can choose the 2.50$ one if you only want to run 
-     only one node on it.
-
-    *Scroll down and give the node a name.
-
-    *After that click “Deploy now” in the overview you should see this:
- 
-![](http://deviantcoin.io/gfx/g/11.png)
-
-
+***Step 1***
+* Download Bitvise [here](https://dl.bitvise.com/BvSshClient-Inst.exe)
 ***
 
-* Connect to the Server. 
+***Step 2***
+* Select the correct installer depending upon your operating system. Then follow the install instructions. 
 
-    *You will need some SSH tool connect. I use “Royal-TS” to manage several connections at once. It’s a bit harder 
-     getting used too but has real value.
-
-    *To connect with “putty” a basic tool refer to [this link](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-)
-
-    *You can find username (root) and password when you click on the newly created instance. The installation has to 
-     finish before!
-
-    *Note: pasting your clipboard is “right click”
-
-
-***
-
+![Example-PuttyInstaller](https://i.imgur.com/yF3694G.png)
 ***
 
 
-## Part 3
-# Automatic server installation and setup.
+## Section C: Connecting to the VPS & Installing the MN script via Bitvise.
 
-* Download and execute script on VPS:
+***Step 1***
+* Copy your VPS IP (you can find this by going to the server tab within Vultr and clicking on your server. 
+![Example-Vultr](https://i.imgur.com/z41MiwY.png)
+***
 
-      wget https://raw.githubusercontent.com/Realbityoda/Deviant/master/deviant_install.sh
+***Step 2***
+* Open the bitvise application and fill in the "Hostname" box with the IP of your VPS.
+![Example-PuttyInstaller](https://i.imgur.com/vkN1alC.png)
+***
 
-      chmod 777 deviant_install.sh
+***Step 3***
+* Copy the root password from the VULTR server page.
+![Example-RootPass](https://i.imgur.com/JnXQXav.png)
+***
 
-      ./deviant_install.sh
+***Step 4***
+* Type "root" as the login/username.
+![Example-Root](https://i.imgur.com/11GMkvA.png)
+***
 
+***Step 5*** 
+* Paste the password into the Bitvise terminal by right clicking (it will not show the password so just press enter)
+![Example-RootPassEnter](https://i.imgur.com/zVhOAKu.png)
+***
 
-![](http://deviantcoin.io/gfx/g/12.png)
+***Step 6*** 
+* Once you have clicked open it will open a security alert (click yes).  
+***
 
-_This process is interactive and takes several minutes._
-_Enter y and press enter when you first setup the server. All dependencies and needed programs will be installed (takes ~10-30 minutes for compilation)_
+***Step 7***
+* Paste the code below into the Bitvise terminal then press enter (it will just go to a new line)
+![Example-RootPassEnter](https://i.imgur.com/vuDtUVj.png)
+
+`wget -q https://raw.githubusercontent.com/Realbityoda/Deviant/master/deviant_install.sh`
+***
+
+***Step 8***
+* Paste the code below into the Bitvise terminal then press enter
+
+`bash deviant_install.sh`
+
+![Example-Bash](https://i.imgur.com/hF5Jjpc.png)
 
 ***
 
-![](http://deviantcoin.io/gfx/g/13.png)
-
-_Enter the the servers IP address (199.247.18.186 in my case) This is the one you configured before and the IP address of the Linux server._
-
-![](http://deviantcoin.io/gfx/g/14.png)
-
-_Enter masternode key which you configured before in the desktop wallet_
-***
-**If you made an error when typing the interactive stuff: ctrl+c and restart the script!**
+***Step 9***
+* Sit back and wait for the install (this will take 10-20 mins)
 ***
 
+***Step 10***
+* When prompted to enter your GEN key - press enter
+
+![Example-installing](https://i.imgur.com/AEP8dpn.png)
 ***
 
-
-## Part 4
-#  **Controlling the Masternode**
-
-*  The script from the last step already started the daemon on VPS.
-
-![](http://deviantcoin.io/gfx/g/15.png)
-
-_To see if everything works type “Deviantd getinfo”_
-
-_You can see the amount of blocks here. Wait till its fully synced till the next step_
-
+***Step 11***
+* You will now see all of the relavant information for your server.
+* Keep this terminal open as we will need the info for the wallet setup.
+![Example-installing](https://i.imgur.com/xMkf391.png)
 ***
 
-* If sync is finished go to your desktop wallet and start MNs in the masternode tab (unlock wallet before).
+## Section D: Preparing the Local wallet
 
-![](http://deviantcoin.io/gfx/g/16.png)
-
-![](http://deviantcoin.io/gfx/g/17.png)
-
-_The status should be “Masternode is Running.” now. This is only an indicator that the network acknowledged it. Check below to see if its running on the MN wallets!_
-
-
+***Step 1***
+* Download and install the Deviant wallet [here](https://deviantcoin.io/)
 ***
 
-* See if node is running: “Deviantd masternode status”
-
-![](http://deviantcoin.io/gfx/g/18.png)
-
-_If you see this status your node is successfully running and you can close the controller wallet! The not capable reason can be ignored. Its important you see status = 9_
-
-_Any status that is not 9 means the node is NOT running correctly! If status is 9 you can ignore the error message there!_
-
-
+***Step 2***
+* Send EXACLY 5,000 DEV coins to a receive address within your wallet.
 ***
 
-***
-## Part 5
-# **Adding more Masternodes**
-
-If you want to setup more masternodes just repeat all the steps. Remember that as the port is fixed to 7118 you will need another VPS instance for each node. On the GUI you can just repeat all the steps and add a new line into the masternode.conf. The controller wallet can hold any number of masternodes as its just a remote. The masternodes actually run in the wallets you setup on the linux instances!
-
-
+***Step 3***
+* Create a text document to temporarily store information that you will need. 
 ***
 
-***
-## Part 6
-# **Staking and Masternodes**
+***step 4***
+* Go to the console within the wallet 
 
-You can unlock your GUI wallet for staking if you want. This gives some extra rewards but the wallet has to run all the time for that to happen. If you don’t want additional staking rewards you can close the GUI wallet after the MNs are in a running state.
-
-
+![Example-console](https://i.imgur.com/2nOEEa5.png)
 ***
 
+***Step 5***
+* Type the command below and press enter 
+
+`masternode outputs` 
+
+![Example-outputs](https://i.imgur.com/sLSJr4E.png)
 ***
 
+***Step 6***
+* Copy the long key (this is your transaction ID) and the 0 or 1 at the end (this is your output index)
+* Paste these into the text document you created earlier as you will need them in the next step.
+***
+
+# Section E: Connecting & Starting the masternode 
+
+***Step 1***
+* Go to the tools tab within the wallet and click open "masternode configuration file" 
+![Example-create](https://i.imgur.com/qiqB6LQ.png)
+***
+
+***Step 2***
+
+* Fill in the form. 
+* For `Alias` type something like "MN01" **don't use spaces**
+* The `Address` is the IP and port of your server (this will be in the Bitvise terminal that you still have open).
+* The `PrivKey` is your masternode private key (This is also in the Bitvise terminal that you have open).
+* The `TxHash` is the transaction ID/long key that you copied to the text file.
+* The `Output Index` is the 0 or 1 that you copied to your text file.
+![Example-create](https://i.imgur.com/9b1I3bk.png)
+
+Click "File Save"
+***
+
+***Step 3***
+* Close out of the wallet and reopen Wallet
+*Click on the Masternodes tab "My masternodes"
+* Click start all in the masternodes tab
+***
+
+***step 4***
+* Check the status of your masternode within the VPS by using the command below:
+
+`deviant-cli masternode status`
+
+`deviant-cli getinfo`
+
+*You should see ***status 4 or 9***
+
+If you do, congratulations! You have now setup a masternode. If you do not, please contact support and they will assist you.  
 ***
