@@ -5,8 +5,6 @@
 
 ## [Basic Masternode Setup Guide - Windows](https://github.com/Deviantcoin/Wallet/wiki/BASIC-MASTERNODE-GUIDE-FOR-WINDOWS) 
 
-## [Multiple Masternode Setup Guide - Windows](https://github.com/Deviantcoin/Wallet/wiki/MULTIPLE-MASTERNODES-SETUP-GUIDE---Windows) 
-
 ## [Hot Cold Wallet Masternode VPS Guide - Windows/Linux](https://github.com/Deviantcoin/Wallet/wiki/DeviantCoin-Hot-&-Cold-VPS-Masternode-on-Windows-&-Linux)
 
 ## [Masternode Video Guide](https://www.youtube.com/watch?v=77wc7yI1EL4) 
