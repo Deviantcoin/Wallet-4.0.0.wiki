@@ -14,4 +14,8 @@
 
 ## [Wallet Syncronization Guide](https://github.com/Deviantcoin/Wallet/wiki/Wallet-Syncronization-Guide) 
 
-## [Compiling Control Wallet - Ubuntu ](https://github.com/Deviantcoin/Wallet/wiki/Compiling-Control-Wallet-DeviantCoin-Masternode-Coin-Ubuntu-14.04) 
+## [Compiling Control Wallet - Ubuntu ](https://github.com/Deviantcoin/Source/blob/master/doc/build-unix.md) 
+
+## [Compiling Control Wallet - Windows ](https://github.com/Deviantcoin/Source/blob/master/doc/build-windows.md) 
+
+## [Compiling Control Wallet - OSX ](https://github.com/Deviantcoin/Source/blob/master/doc/build-osx.md) 
